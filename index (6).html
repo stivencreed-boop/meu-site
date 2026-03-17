@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Secret Protocol: Lipo Effect in 3 Days</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #0d0d0d;
+            --text-light: #f0f0f0;
+            --text-medium: #cccccc;
+            --highlight-purple: #B2006B; /* Beetroot Purple */
+            --accent-shadow: rgba(178, 0, 107, 0.4);
+            --border-radius-sm: 8px;
+            --border-radius-md: 12px;
+            --spacing-xs: 0.5rem;
+            --spacing-sm: 1rem;
+            --spacing-md: 1.5rem;
+            --spacing-lg: 2.5rem;
+            --spacing-xl: 4rem;
+            --max-width: 1000px;
+        }
+
+        /* Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        a {
+            text-decoration: none;
+            color: var(--highlight-purple);
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: var(--text-light);
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            color: var(--text-light);
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        h1 {
+            font-size: clamp(2.2rem, 5vw, 3.8rem);
+            font-weight: 800;
+        }
+
+        h2 {
+            font-size: clamp(1.8rem, 4vw, 3rem);
+            font-weight: 700;
+        }
+
+        h3 {
+            font-size: clamp(1.4rem, 3vw, 2.2rem);
+            font-weight: 600;
+        }
+
+        p {
+            font-size: 1.1rem;
+            margin-bottom: var(--spacing-sm);
+            color: var(--text-medium);
+        }
+
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 var(--spacing-md);
+        }
+
+        section {
+            padding: var(--spacing-xl) 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            background-color: var(--highlight-purple);
+            color: var(--text-light);
+            padding: var(--spacing-md) var(--spacing-lg);
+            border-radius: var(--border-radius-sm);
+            font-size: 1.25rem;
+            font-weight: 700;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 8px 20px var(--accent-shadow);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .btn:hover {
+            background-color: #d1007e; /* Slightly lighter purple */
+            transform: translateY(-3px);
+            box-shadow: 0 12px 25px var(--accent-shadow);
+        }
+
+        .btn-large {
+            font-size: clamp(1.4rem, 3vw, 1.8rem);
+            padding: var(--spacing-lg) var(--spacing-xl);
+            width: 100%;
+            max-width: 400px;
+        }
+
+        /* Header & Timer */
+        .header {
+            background-color: rgba(0, 0, 0, 0.8);
+            padding: var(--spacing-sm) 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(5px);
+        }
+
+        .timer-bar {
+            background-color: var(--highlight-purple);
+            color: var(--text-light);
+            padding: var(--spacing-xs) 0;
+            font-size: 1.1rem;
+            font-weight: 600;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: var(--spacing-sm);
+            box-shadow: 0 4px 15px var(--accent-shadow);
+        }
+
+        .timer-bar span {
+            font-size: 1.3rem;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            background-color: rgba(0, 0, 0, 0.2);
+            padding: 0.2rem 0.6rem;
+            border-radius: var(--border-radius-sm);
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding-top: var(--spacing-xl);
+            padding-bottom: var(--spacing-xl);
+            background: linear-gradient(180deg, var(--bg-dark) 0%, rgba(13, 13, 13, 0.8) 100%), 
+                        url('https://via.placeholder.com/1920x1080/1a1a1a/cccccc?text=PURPLE+JUICE+WITH+MEASURING+TAPE+IMAGE') no-repeat center center/cover;
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: var(--spacing-lg);
+            background-color: rgba(0, 0, 0, 0.6);
+            border-radius: var(--border-radius-md);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        .hero h1 {
+            color: var(--highlight-purple);
+            text-shadow: 0 0 15px rgba(178, 0, 107, 0.8);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .hero p {
+            font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+            color: var(--text-light);
+            margin-bottom: var(--spacing-lg);
+            font-weight: 400;
+        }
+
+        /* Problem & Discovery Sections */
+        .problem, .discovery {
+            background-color: #1a1a1a;
+            text-align: center;
+            padding: var(--spacing-xl) 0;
+        }
+
+        .problem h2, .discovery h2 {
+            color: var(--highlight-purple);
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .problem p, .discovery p {
+            max-width: 800px;
+            margin: 0 auto var(--spacing-lg) auto;
+            font-size: 1.2rem;
+        }
+
+        /* E-book Content Section */
+        .ebook-content {
+            background-color: var(--bg-dark);
+            padding: var(--spacing-xl) 0;
+        }
+
+        .ebook-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--spacing-xl);
+            align-items: center;
+        }
+
+        @media (min-width: 768px) {
+            .ebook-grid {
+                grid-template-columns: 1.2fr 1fr;
+            }
+        }
+
+        .ebook-info h2 {
+            color: var(--highlight-purple);
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .ebook-info ul {
+            list-style: none;
+            padding: 0;
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .ebook-info ul li {
+            background-color: #1a1a1a;
+            padding: var(--spacing-sm) var(--spacing-md);
+            margin-bottom: var(--spacing-sm);
+            border-radius: var(--border-radius-sm);
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+            font-size: 1.1rem;
+            color: var(--text-light);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            transition: transform 0.2s ease;
+        }
+
+        .ebook-info ul li:hover {
+            transform: translateX(5px);
+        }
+
+        .ebook-info ul li::before {
+            content: '✓';
+            color: var(--highlight-purple);
+            font-weight: 800;
+            font-size: 1.3rem;
+        }
+
+        .ebook-mockup {
+            text-align: center;
+            position: relative;
+            padding: var(--spacing-lg);
+        }
+
+        .ebook-mockup img {
+            max-width: 100%;
+            height: auto;
+            border-radius: var(--border-radius-md);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+            transition: transform 0.3s ease;
+        }
+
+        .ebook-mockup img:hover {
+            transform: scale(1.03);
+        }
+
+        /* Testimonials Section */
+        .testimonials {
+            background-color: #1a1a1a;
+            padding: var(--spacing-xl) 0;
+            text-align: center;
+        }
+
+        .testimonials h2 {
+            color: var(--highlight-purple);
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: var(--spacing-md);
+            margin-top: var(--spacing-lg);
+        }
+
+        .testimonial-card {
+            background-color: #2a2a2a;
+            padding: var(--spacing-md);
+            border-radius: var(--border-radius-md);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+            text-align: left;
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .testimonial-card::before {
+            content: '💬'; /* Chat bubble icon */
+            position: absolute;
+            top: var(--spacing-md);
+            right: var(--spacing-md);
+            font-size: 2rem;
+            opacity: 0.1;
+            color: var(--highlight-purple);
+        }
+
+        .testimonial-card p {
+            font-style: italic;
+            font-size: 1rem;
+            color: var(--text-medium);
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .testimonial-card .author {
+            font-weight: 600;
+            color: var(--text-light);
+            font-size: 0.9rem;
+            text-align: right;
+            display: block;
+        }
+
+        /* Offer Section */
+        .offer {
+            background: linear-gradient(135deg, var(--highlight-purple) 0%, #800080 100%);
+            padding: var(--spacing-xl) 0;
+            text-align: center;
+            color: var(--text-light);
+            box-shadow: inset 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .offer h2 {
+            color: var(--text-light);
+            margin-bottom: var(--spacing-md);
+            text-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .offer-price {
+            margin: var(--spacing-lg) 0;
+        }
+
+        .offer-price .old-price {
+            font-size: 1.8rem;
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: line-through;
+            font-weight: 400;
+            display: block;
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .offer-price .new-price {
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            font-weight: 800;
+            color: var(--text-light);
+            display: block;
+            text-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+        }
+
+        .offer .btn {
+            margin-top: var(--spacing-lg);
+        }
+
+        /* Guarantee Section */
+        .guarantee {
+            background-color: var(--bg-dark);
+            padding: var(--spacing-xl) 0;
+            text-align: center;
+        }
+
+        .guarantee h2 {
+            color: var(--highlight-purple);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .guarantee-box {
+            background-color: #1a1a1a;
+            padding: var(--spacing-lg);
+            border-radius: var(--border-radius-md);
+            max-width: 700px;
+            margin: var(--spacing-lg) auto;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+            border: 2px solid var(--highlight-purple);
+            position: relative;
+        }
+
+        .guarantee-box::before {
+            content: '🔒'; /* Lock icon */
+            position: absolute;
+            top: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: var(--highlight-purple);
+            padding: 0.5rem 1rem;
+            border-radius: var(--border-radius-sm);
+            font-size: 1.5rem;
+            box-shadow: 0 5px 15px var(--accent-shadow);
+        }
+
+        .guarantee-box p {
+            font-size: 1.15rem;
+            color: var(--text-light);
+        }
+
+        /* FAQ Section */
+        .faq {
+            background-color: #1a1a1a;
+            padding: var(--spacing-xl) 0;
+        }
+
+        .faq h2 {
+            text-align: center;
+            color: var(--highlight-purple);
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .faq-item {
+            background-color: #2a2a2a;
+            margin-bottom: var(--spacing-md);
+            border-radius: var(--border-radius-md);
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .faq-question {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: var(--spacing-md);
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: var(--text-light);
+            background-color: #333;
+            transition: background-color 0.3s ease;
+        }
+
+        .faq-question:hover {
+            background-color: #444;
+        }
+
+        .faq-question .icon {
+            font-size: 1.5rem;
+            transition: transform 0.3s ease;
+        }
+
+        .faq-answer {
+            padding: 0 var(--spacing-md);
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease-out, padding 0.4s ease-out;
+            color: var(--text-medium);
+            font-size: 1rem;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 200px; /* Adjust based on content */
+            padding: var(--spacing-sm) var(--spacing-md) var(--spacing-md) var(--spacing-md);
+        }
+
+        .faq-item.active .faq-question .icon {
+            transform: rotate(180deg);
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #000;
+            color: var(--text-medium);
+            text-align: center;
+            padding: var(--spacing-md) 0;
+            font-size: 0.9rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .footer p {
+            margin: 0;
+            color: var(--text-medium);
+        }
+
+        /* Utility Classes */
+        .text-center {
+            text-align: center;
+        }
+        .mb-lg { margin-bottom: var(--spacing-lg); }
+        .mb-md { margin-bottom: var(--spacing-md); }
+        .mt-lg { margin-top: var(--spacing-lg); }
+        .mt-md { margin-top: var(--spacing-md); }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="timer-bar">
+            This exclusive offer expires in: <span>14:59</span>
+            <!-- Note: This timer is visual. A functional timer would require JavaScript, which is not allowed by the rules. -->
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>No More Bloated Belly! Visibly Debloat in 72 Hours and Feel Your Clothes Loosen!</h1>
+            <p>Discover the 'Molecular Alchemy' of 3 Simple Ingredients that Activate the 'Lipo Effect' Without Restrictive Diets or Exhausting Workouts.</p>
+            <a href="#offer" class="btn btn-large">I Want to Debloat Now!</a>
+        </div>
+    </section>
+
+    <section class="problem">
+        <div class="container">
+            <h2>Have you ever felt this way?</h2>
+            <p>Waking up with a relatively flat stomach, and throughout the day, feeling it swell, bloat, as if you'd swallowed a ball? That discomfort that tightens your pants, makes you hide your body, and undermines your self-esteem?</p>
+            <p>It's not your fault! This feeling of 'going to bed slim and waking up bloated' isn't about what you ate, but about silent inflammation and intestinal waste that trap your body, preventing it from naturally debloating.</p>
+        </div>
+    </section>
+
+    <section class="discovery">
+        <div class="container">
+            <h2>The Discovery Aesthetic Clinics Hide From You!</h2>
+            <p>For years, aesthetic clinics and the weight loss industry have kept a closely guarded secret. A powerful combination of 3 natural, accessible, and scientifically proven ingredients that, together, create a 'Molecular Alchemy' capable of deflating your body, sweeping away intestinal waste, and activating a natural 'Lipo Effect'.</p>
+            <p>It's as if your body switches on a 'turbo mode' for debloating, eliminating excess fluids and toxins that make you appear larger than you actually are.</p>
+        </div>
+    </section>
+
+    <section class="ebook-content">
+        <div class="container ebook-grid">
+            <div class="ebook-info">
+                <h2>What You'll Find Inside "The Secret Protocol: Lipo Effect in 3 Days"</h2>
+                <ul>
+                    <li>The Awakening of Natural Lipo: How to activate your body's deep debloating mechanism in less than 24 hours.</li>
+                    <li>The Intestinal Broom: The secret to sweeping away years of accumulated waste that causes bloating and discomfort.</li>
+                    <li>The Secret Thermogenesis Activator: The exact combination of 3 ingredients that accelerate your metabolism and burn localized fat.</li>
+                    <li>The End of Retention: Say goodbye to bloating caused by excess fluids and feel light and free.</li>
+                    <li>Exclusive Recipes: The detailed step-by-step guide to prepare your "Lipo Effect" juice in minutes.</li>
+                    <li>3-Day Plan: The exact protocol to see visible results in just 72 hours.</li>
+                </ul>
+                <a href="#offer" class="btn">Debloat in 3 Days!</a>
+            </div>
+            <div class="ebook-mockup">
+                <!-- Placeholder for e-book mockup image on iPhone and Tablet -->
+                <img src="https://via.placeholder.com/600x400/1a1a1a/cccccc?text=EBOOK+MOCKUP+IPHONE+TABLET" alt="Mockup of The Secret Protocol e-book on an iPhone and a Tablet">
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <h2>Those Who Tried It, Loved the Results!</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <p>"My pants fell off today! I couldn't believe the difference in just 2 days. The bloating is gone!"</p>
+                    <span class="author">- Ana P.</span>
+                </div>
+                <div class="testimonial-card">
+                    <p>"The taste is wonderful, and I already feel the difference in my belly. I feel so much lighter!"</p>
+                    <span class="author">- Carla M.</span>
+                </div>
+                <div class="testimonial-card">
+                    <p>"I always suffered from bloating, but this protocol is magic! In 72h, my belly is visibly flatter. I recommend it!"</p>
+                    <span class="author">- Bia S.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="offer" class="offer">
+        <div class="container">
+            <h2>Your Chance to Transform Your Body Starts Now!</h2>
+            <p>Imagine yourself in 3 days, feeling your clothes looser, your belly flatter, and your energy renewed. The value of accessing a protocol that aesthetic clinics charge thousands of dollars to replicate would easily be $97.00. But, for a VERY LIMITED TIME, for the first people who decide to transform their body TODAY, you will get access to 'The Secret Protocol: Lipo Effect in 3 Days' for only:</p>
+            <div class="offer-price">
+                <span class="old-price">From $97.00</span>
+                <span class="new-price">For ONLY $17.97!</span>
+            </div>
+            <a href="#" class="btn btn-large">Click Here and Secure Your Access Now!</a>
+        </div>
+    </section>
+
+    <section class="guarantee">
+        <div class="container">
+            <h2>Your Satisfaction is 100% Guaranteed or Your Money Back!</h2>
+            <div class="guarantee-box">
+                <p>We are so confident in the effectiveness of 'The Secret Protocol: Lipo Effect in 3 Days' that we offer an unconditional 7-day guarantee. If for any reason you are not completely satisfied with your results, simply send us an email, and we will refund every penny of your investment. No questions asked, no bureaucracy. Your risk is ZERO!</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Q: Can I use the protocol if I am breastfeeding?
+                        <span class="icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>A: We recommend that pregnant and breastfeeding women consult a doctor or nutritionist before starting any new protocol. Your baby's safety is our priority!</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Q: Does the juice taste good?
+                        <span class="icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>A: Yes! The combination of the 3 ingredients results in a refreshing and tasty drink, easy to incorporate into your daily routine. You'll be surprised!</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Q: Can men also drink the juice?
+                        <span class="icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>A: Absolutely! 'The Secret Protocol' is based on universal physiological principles of anti-inflammation and detoxification, being equally effective for men who want to debloat and flatten their belly.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Q: Do I need special equipment or hard-to-find ingredients?
+                        <span class="icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>A: Not at all! The 3 ingredients are easily found in any supermarket or farmer's market, and preparation is simple, without the need for expensive equipment.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2023 The Secret Protocol. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Script for FAQ (Accordion) functionality
+        document.addEventListener('DOMContentLoaded', () => {
+            const faqQuestions = document.querySelectorAll('.faq-question');
+
+            faqQuestions.forEach(question => {
+                question.addEventListener('click', () => {
+                    const parentItem = question.closest('.faq-item');
+                    parentItem.classList.toggle('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
